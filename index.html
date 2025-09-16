@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="title" content="frontend mentor challenge">
+  <meta name="description" content="creating multi step form">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Frontend Mentor | Multi-step form</title>
+</head>
+<body>
+  <main>
+    <article>
+      <div class="container">
+        <div class="sidebar-progress">
+          <div class="progress-step step-1 active">
+            <div class="circle">
+              <p class="step-number">1</p>
+            </div>
+            <div class="progress-step-content">
+              <p class="progress-step-title">Step 1</p>
+              <h3 class="progress-step-desc">Your Info</h3>
+            </div>
+          </div>
+          <div class="progress-step step-2">
+            <div class="circle">
+              <p class="step-number">2</p>
+            </div>
+            <div class="progress-step-content">
+              <p class="progress-step-title">Step 2</p>
+              <h3 class="progress-step-desc">Select plan</h3>
+            </div>
+          </div>
+          <div class="progress-step step-3">
+            <div class="circle">
+              <p class="step-number">3</p>
+            </div>
+            <div class="progress-step-content">
+              <p class="progress-step-title">Step 3</p>
+              <h3 class="progress-step-desc">Add-ons</h3>
+            </div>
+          </div>
+          <div class="progress-step step-4">
+            <div class="circle">
+              <p class="step-number">4</p>
+            </div>
+            <div class="progress-step-content">
+              <p class="progress-step-title">Step 4</p>
+              <h3 class="progress-step-desc">Summary</h3>
+            </div>
+          </div>
+        </div>
+        <div class="form-display">
+          <div class="form-step personal-info ">
+            <div class="form-header">
+              <h1 class="form-title">Personal Info</h1>
+              <p class="form-desc">Please provide your name, email address, and phone number.</p>
+            </div>
+            <form action="" class="step-info">
+              <div class="input-container">
+                <label class="label-container" for="name">Name
+                  <p class="error" >This field is required valid name</p>
+                </label>
+                <input type="text" name="name" id="name" placeholder="e.g. Stephen King" required>
+              </div>
+              <div class="input-container">
+                <label class="label-container" for="email">Email Address
+                  <p class="error" >This field is required valid email address</p>
+                </label>
+                <input type="email" name="email" id="email" placeholder="e.g. stephenking@lorem.com" required>
+              </div> 
+              <div class="input-container">
+                <label class="label-container" for="phone">Phone Number
+                  <p class="error" >This field is required valid phone number</p>
+                </label>
+                <input type="tel" name="phone" id="phone" placeholder="+123 456 789" required>
+              </div> 
+            </form>
+          </div>
+          <div class="form-step plan ">
+            <div class="form-header">
+              <h1 class="form-title">Select Your Plan</h1>
+              <p class="form-desc">You have the option of monthly or yearly billing.</p>
+            </div>
+            <div class="card-plan-container">
+              <label class="card-plan">
+                <input type="radio" name="plan" value="arcade" hidden>
+                <img src="assets/images/icon-arcade.svg" alt="arcade">
+                <div class="card-info">
+                  <p class="card-title">Arcade</p>
+                  <span class="card-price">$9/mo</span>
+                  <span class="discount">2 months free</span>
+                </div>
+              </label>
+              <label class="card-plan">
+                <input type="radio" name="plan" value="advanced" hidden>
+                <img src="assets/images/icon-advanced.svg" alt="advanced">
+                <div class="card-info">
+                  <p class="card-title">Advanced</p>
+                  <span class="card-price">$12/mo</span>
+                  <span class="discount">2 months free</span>
+                </div>
+              </label>
+              <label class="card-plan">
+                <input type="radio" name="plan" value="pro" hidden>
+                <img src="assets/images/icon-pro.svg" alt="pro">
+                <div class="card-info">
+                  <p class="card-title">Pro</p>
+                  <span class="card-price">$15/mo</span>
+                  <span class="discount">2 months free</span>
+                </div>
+              </label>
+            </div>
+            <div class="switcher">                
+              <label for="plan-toggle" class="toggle">
+                <input type="checkbox" id="plan-toggle">
+                <p class="monthly">Monthly</p>
+                <div class="toggle-fill"></div>
+                <p class="yearly">Yearly</p>
+              </label>
+            </div>
+          </div>
+          <div class="form-step addon ">
+            <div class="form-header">
+              <h1 class="form-title">Pick add-ons</h1>
+              <p class="form-desc">Add-ons help enhance your gaming experience.</p>
+            </div>
+            <div class="addon-card-container">
+              <div class="addon-card">
+                <label for="addon-online" class="addon-wrapper">
+                  <input type="checkbox" id="addon-online">
+                  <div class="addon-info">
+                    <p class="card-title">Online service</p>
+                    <p class="card-addon-desc">Access to multiplayer games</p>
+                  </div>
+                </label>
+                <span class="card-price">+$1/mo</span>
+              </div>
+              <div class="addon-card">
+                <label for="addon-storage" class="addon-wrapper">
+                  <input type="checkbox" id="addon-storage">
+                  <div class="addon-info">
+                    <p class="card-title">Larger storage</p>
+                    <p class="card-addon-desc">Extra 1TB of cloud save</p>
+                  </div>
+                </label>
+                <span class="card-price">+$2/mo</span>
+              </div>
+              <div class="addon-card">
+                <label for="addon-profile" class="addon-wrapper">
+                  <input type="checkbox" id="addon-profile">
+                  <div class="addon-info">
+                    <p class="card-title">Customizable Profile</p>
+                    <p class="card-addon-desc">Custom theme on your profile</p>
+                  </div>
+                </label>
+                <span class="card-price">+$2/mo</span>
+              </div>
+            </div>
+          </div>
+          <div class="form-step summary ">
+            <div class="form-header">
+              <h1 class="form-title">Finishing ups</h1>
+              <p class="form-desc">Double-check everything looks OK before confirming.</p>
+            </div>
+            <div class="summary-box">
+              <div class="selected-item">
+                <div class="plan-container">
+                  <div class="plan-selected">
+                    <p class="plan-title"></p>
+                    <button type="button" class="btn-change">Change</button>
+                  </div>
+                  <span class="plan-price"></span>
+                </div>
+                <hr>
+                <div class="addon-container"></div>
+              </div>
+              <div class="total-billing">
+                <p class="total-title"></p>
+                <span class="total-price"></span>
+              </div>
+            </div>
+          </div>
+          <div class="button-container hidden">
+            <button class="btn btn-back">Go Back</button>
+            <button class="btn btn-next">Next Step</button>
+            <button class="btn btn-confirm">Confirm</button>
+          </div>
+          <div class="confirmation">
+            <img src="./assets/images/icon-thank-you.svg" alt="checkmark">
+            <h2>Thank You!</h2>
+            <p>Thanks for confirming your subscription! We hope you have fun using our platform. If you ever need support, please feel free to email us at support@loremgaming.com.</p>
+            <button class="btn btn-home">Home</button>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+
+  <script src="./script.js"></script>
+</body>
+</html>
